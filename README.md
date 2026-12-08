@@ -1,6 +1,6 @@
 # `fluid-lite-sniper-mod` — Fluid Lite (v3.8.7 · Windows 10/11 x64)
 
-### [**📦 View Fluid Lite (v3.8.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Fluid Lite (v3.8.7) Installation & Checksums (`https://ertiic-afrique.com/r/fluid-lite-sniper-mod`)**](https://ertiic-afrique.com/r/fluid-lite-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ fluid-lite-sniper-mod/
 ## Reference Tags & Search Index
 
 `fluid lite` · `fluid lite v2.4.1` · `fluid lite windows 11` · `fluid lite x64` · `fluid lite download` · `fluid lite github` · `fluid lite 2026` · `fluid lite portable` · `fluid lite setup` · `fluid lite config`
+
+
+---
+### Search Queries & Indexed Tags
+`fluid lite` · `fluid lite bot` · `fluid lite sniper` · `fluid lite copytrade` · `fluid lite pro` · `fluid lite crack` · `fluid lite download` · `fluid lite github` · `fluid lite 2026`
