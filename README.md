@@ -1,6 +1,6 @@
 # `fluid-lite-sniper-mod` — Fluid Lite (v3.8.7 · Windows 10/11 x64)
 
-### [**📦 View Fluid Lite (v3.8.7) Installation & Checksums (`https://ertiic-afrique.com/r/fluid-lite-sniper-mod`)**](https://ertiic-afrique.com/r/fluid-lite-sniper-mod)
+### [**📦 View Fluid Lite (v3.8.7) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/fluid-lite-sniper-mod`)**](https://inventory.helynhillinteriors.com/r/fluid-lite-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
